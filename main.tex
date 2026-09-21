@@ -1,309 +1,171 @@
 \documentclass[letterpaper,11pt]{article}
 
-\usepackage{latexsym}
 \usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
-\usepackage{hyphenat}
 \usepackage{fontawesome}
+\usepackage{xcolor}
 \input{glyphtounicode}
 
-
-%---------- FONT OPTIONS ----------
-% sans-serif
-% \usepackage[sfdefault]{FiraSans}
-% \usepackage[sfdefault]{roboto}
-% \usepackage[sfdefault]{noto-sans}
-% \usepackage[default]{sourcesanspro}
-
-% serif
-% \usepackage{CormorantGaramond}
-% \usepackage{charter}
-
-
 \pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
-\fancyfoot{}
+\fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
+\fancyfoot[C]{\small \thepage}
+\setlength{\footskip}{18pt}
 
-% Adjust margins
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
-\setlength{\footskip}{12pt}
+\addtolength{\oddsidemargin}{-0.45in}
+\addtolength{\evensidemargin}{-0.45in}
+\addtolength{\textwidth}{0.9in}
+\addtolength{\topmargin}{-0.55in}
+\addtolength{\textheight}{0.95in}
 
 \urlstyle{same}
-
 \raggedbottom
 \raggedright
 \setlength{\tabcolsep}{0in}
-
-% Sections formatting
-\titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
-
-% Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
 
-%-------------------------
-% Custom commands
+\titleformat{\section}{\vspace{-2pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
-\newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
-}
-
-
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
 \newcommand{\resumeSubheading}[4]{
   \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
-      \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-7pt}
+  \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-6pt}
 }
-
-
-\newcommand{\resumeSubSubheading}[2]{
-    \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \textit{\small#1} & \textit{\small #2} \\
-    \end{tabular*}\vspace{-7pt}
-}
-
-
-\newcommand{\resumeEducationHeading}[6]{
-  \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
-      \textit{\small#3} & \textit{\small #4} \\
-      \textit{\small#5} & \textit{\small #6} \\
-    \end{tabular*}\vspace{-5pt}
-}
-
-
 \newcommand{\resumeProjectHeading}[2]{
-    \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \small#1 & #2 \\
-    \end{tabular*}\vspace{-7pt}
-}
-
-
-\newcommand{\resumeOrganizationHeading}[4]{
   \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & \textit{\small #2} \\
-      \textit{\small#3}
-    \end{tabular*}\vspace{-7pt}
+  \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+    \small #1 & \small #2 \\
+  \end{tabular*}\vspace{-6pt}
 }
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
-
-\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
-
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.14in,label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
-
-%-------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.22in,itemsep=1pt,topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
 
 \begin{document}
 
-%---------- HEADING ----------
-
 \begin{center}
-	\textbf{\Huge \scshape Luu Trong Vinh} \\ \vspace{3pt}
+	{\Huge \scshape Vinh Trong Luu} \\ \vspace{3pt}
 	\small
-	\faMobile \hspace{.5pt} {+84 847 727 189}
-	$|$
-	\faAt \hspace{.5pt} \href{mailto:vinh180902@gmail.com}{\color{blue}vinh180902@gmail.com}
-	$|$
-	\faLinkedinSquare \hspace{.5pt} \href{https://www.linkedin.com/in/fazeltv/}{\color{blue}LinkedIn}
-	$|$
-	\faGithub \hspace{.5pt} \href{https://github.com/vinhtocdo198}{\color{blue}GitHub}
-	$|$
-	\faMapMarker \hspace{.5pt} {Hanoi, Vietnam}
+	\faMobile\hspace{.4pt} +84 847 727 189
+	\;|\;
+	\faAt\hspace{.4pt} \href{mailto:vinh180902@gmail.com}{vinh180902@gmail.com}
+	\;|\;
+	\faLinkedinSquare\hspace{.4pt} \href{https://www.linkedin.com/in/fazeltv/}{LinkedIn}
+	\;|\;
+	\faGithub\hspace{.4pt} \href{https://github.com/vinhtocdo198}{GitHub}
+	\;|\;
+	\faMapMarker\hspace{.4pt} Hanoi, Vietnam
 \end{center}
 
-
-
-%----------- EDUCATION -----------
-
 \section{Education}
-\vspace{3pt}
 \resumeSubHeadingListStart
-
-\resumeEducationHeading
+\resumeSubheading
 {La Trobe University}{Melbourne, Australia}
-{Bachelor of Computer Science, majoring Software Engineering;   \textbf{GPA: 87.69/100.00}}{Nov 2022 \textbf{--} Jun 2024}
-{La Trobe South East Asia Excellence Scholarship - 30\%}{}
+{Bachelor of Computer Science (Software Engineering)}{Nov 2022 -- Jun 2024}
+\resumeItemListStart
+\resumeItem{Average mark: \textbf{87.69/100}, calculated from 16 numerically graded La Trobe subjects; transferred credits excluded.}
+\resumeItem{Provost's Commendation Award 2023; La Trobe South East Asia Excellence Scholarship (30\%).}
+\resumeItemListEnd
 
 \resumeSubheading
 {Hanoi University of Science and Technology}{Hanoi, Vietnam}
-{Bachelor of Information Technology;   \textbf{GPA: 3.53/4.0}}{Oct 2020 \textbf{--} Sep 2022}
-
+{Information Technology -- Transfer Program to La Trobe University}{Oct 2020 -- Sep 2022}
+\resumeItemListStart
+\resumeItem{Completed the first two years of the transfer pathway before continuing the Bachelor of Computer Science at La Trobe University. Calculated GPA: \textbf{3.53/4.0}.}
+\resumeItem{Coursework included calculus, algebra, probability and statistics, discrete mathematics, data structures and algorithms, Java programming, and databases.}
+\resumeItemListEnd
 \resumeSubHeadingListEnd
 
-
-
-%----------- SKILLS -----------
-
-\section{Skills}
-\vspace{2pt}
+\section{Professional Experience}
 \resumeSubHeadingListStart
-\small{\item{
-	            \textbf{Languages:}{ C/C++, C\#, Java, SQL} \\ \vspace{3pt}
-	            \textbf{Technologies:}{ Unreal Engine 4/5, Unreal Blueprints, Epic Online Services, Perforce, Git, Docker} \\ \vspace{3pt}
-	      }}
-\resumeSubHeadingListEnd
-
-
-
-%----------- EXPERIENCE -----------
-
-\section{Experience}
-\vspace{3pt}
-\resumeSubHeadingListStart
-
 \resumeSubheading
 {Soliz Interactive}{Hanoi, Vietnam}
-{Unreal Developer}{Sep 2024 \textbf{--} Present, Full-time}
+{Unreal Developer}{Sep 2024 -- Present, Full-time}
 \resumeItemListStart
-\resumeItem{Developed gameplay mechanics and UI features across multiple shipped titles including Zone Nine Nihilation (Epic Games Store) and Katana Inu (Steam) using both C++ and Blueprints in Unreal Engine 5.}
-\resumeItem{Implemented and maintained single-player and multiplayer game systems using Unreal Engine's networking framework.}
-\resumeItem{Took over and completed the Epic Online Services integration ahead of the previous timeline, enabling cross-platform online functionality across the company's projects.}
-\resumeItem{Managed the company's Epic Games Dev Portal, covering organization settings, game version releases, access key management, and store configuration.}
-\resumeItem{Collaborated with a cross-functional team across the full game development lifecycle.}
+\resumeItem{Develop gameplay systems and UI features in Unreal Engine 5 using C++ and Blueprints across multiple commercial game projects.}
+\resumeItem{Implement and maintain single-player and multiplayer systems using Unreal Engine's networking framework.}
+\resumeItem{Completed Epic Online Services integration for authentication, matchmaking, friends, voice chat, and storage, enabling cross-platform online functionality.}
+\resumeItem{Manage selected Epic Games developer-platform tasks including builds, releases, access configuration, and store settings.}
 \resumeItemListEnd
 
 \resumeSubheading
 {Softdreams}{Hanoi, Vietnam}
-{Android Developer}{Dec 2023 \textbf{--} Feb 2024, Internship}
+{Android Developer}{Dec 2023 -- Feb 2024, Internship}
 \resumeItemListStart
-\resumeItem{Developed and maintained EasyDocs, an application that streamlines online electronic contract management operations on Android and iOS platforms.}
-\resumeItem{Delivered optimal UI/UX for the mobile app and developed new functionalities, such as sharing contracts and viewing contract history.}
-\resumeItem{Collaborated with cross-functional teams, including business analysts, testing teams, and design teams, to ensure high-quality feature delivery.}
+\resumeItem{Developed and maintained features for EasyDocs, an electronic contract-management application, including contract sharing, history views, and UI/UX improvements.}
+\resumeItem{Worked with business analysts, testers, and designers throughout feature development and delivery.}
 \resumeItemListEnd
-
 \resumeSubHeadingListEnd
 
-
-
-%----------- AWARDS & ACHIEVEMENTS -----------
-
-\section{Awards \& Achievements}
-\vspace{2pt}
+\section{Projects}
 \resumeSubHeadingListStart
-\small{\item{
-	            \textbf{Innovation \& Creativity Prize at Vietnam Game Jam:}{ A game development contest organized by Garena in Vietnam, where the top 20 teams nationwide compete in a 48-hour Offline Round to challenge their product development skills and turn ideas into playable game experiences. (Jul 2026)} \\ \vspace{3pt}
-	            \textbf{Provost’s Commendation:}{ La Trobe University's award for students who have completed a minimum of 90 credit points and achieved a Weighted Average Mark (WAM) of at least 85\% across all subjects undertaken in the 2023 academic year. (Apr 2024)} \\ \vspace{3pt}
+
+\resumeProjectHeading
+{\textbf{Zone Nine Nihilation} $|$ \emph{Unreal Engine 5} $|$ \href{https://store.epicgames.com/en-US/p/zone-nine-nihilation-dd79bd}{\textcolor{blue}{Epic Games Store}}}{\textit{Oct 2024 -- Present}}
+\resumeItemListStart
+\resumeItem{Contributed gameplay, networking, and UI systems using C++ and Blueprints; integrated Epic Online Services for core multiplayer functionality.}
+\resumeItem{Implemented recoil and bullet-spread systems, customizable crosshairs, spectator functionality, localization support, and Common UI components.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Control} $|$ \emph{Team Leader \& UE5 Developer} $|$ \href{https://fazeltv.itch.io/control}{\textcolor{blue}{itch.io}}}{\textit{Jul 2026}}
+\resumeItemListStart
+\resumeItem{Led the team developing a sci-fi stealth-action puzzle game in Unreal Engine 5 for Vietnam Game Jam.}
+\resumeItem{Contributed to the narrative and dialogue system; developed the note and memory-record systems, user interface, introductory tutorial, and level layouts.}
+\resumeItem{Team received the \textbf{Innovation \& Creativity Prize}.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Trendall Project} $|$ \emph{La Trobe University Capstone Project}}{\textit{Mar 2024 -- Jun 2024}}
+\resumeItemListStart
+\resumeItem{Worked in a five-person team to build an online database for the Trendall Research Centre at La Trobe University.}
+\resumeItem{Extracted and matched structured information from OCR-processed PDF material, developed CRUD API endpoints, and built user-facing web interfaces.}
+\resumeItem{Capstone result: \textbf{82/100}.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Awards \& Scholarships}
+\resumeSubHeadingListStart
+\small\item{
+            \textbf{Innovation \& Creativity Prize - Vietnam Game Jam} (Jul 2026): Team award for \textit{Control}; served as team leader and UE5 developer.\\[3pt]
+            \textbf{Provost's Commendation Award - La Trobe University} (Apr 2024): Academic commendation awarded for strong academic performance during the 2023 academic year.\\[3pt]
+            \textbf{La Trobe South East Asia Excellence Scholarship}: 30\% scholarship.
+      }
+\resumeSubHeadingListEnd
+
+\section{Technical Skills \& Interests}
+\resumeSubHeadingListStart
+\small\item{
+            \textbf{Programming:} C++, C\#, Java, SQL \\[3pt]
+            \textbf{Technologies:} Unreal Engine 4/5, Unreal Blueprints, Epic Online Services, Perforce, Git, Docker \\[3pt]
+            \textbf{Academic interests:} Computer graphics, real-time systems, software engineering, distributed and networked systems
+      }
+\resumeSubHeadingListEnd
+
+\section{Languages}
+\vspace{2pt}
+
+\resumeSubHeadingListStart
+\small{
+	\item{
+	            \textbf{Vietnamese:} Native
+	            \\[3pt]
+	            \textbf{English:} IELTS General Training -- Overall Band 8.0 (Jul 2024)
+	            \\[2pt]
+	            \hspace{4.1em} IELTS Academic -- Overall Band 7.5 (Aug 2022)
 	      }}
 \resumeSubHeadingListEnd
 
-
-
-%----------- PROJECTS -----------
-
-\section{Projects}
-\vspace{3pt}
-\resumeSubHeadingListStart
-
-\resumeProjectHeading
-{\textbf{Zone Nine Nihilation} $|$ \emph{\href{https://store.epicgames.com/en-US/p/zone-nine-nihilation-dd79bd}{\color{blue}Epic Games Store}}}{}
-\resumeItemListStart
-\resumeItem{A competitive 5v5 PvPvE multiplayer third-person shooter set in a post-apocalyptic world, currently in closed beta on the Epic Games Store.}
-\resumeItem{Contributed gameplay and UI features using Unreal Engine 5, both C++ and Blueprints. Integrated Epic Online Services for essential multiplayer functionalities (Authentication, Matchmaking, Friends, Voice Chat, Storage).}
-\resumeItem{Enhanced the gunplay system by adding recoil mechanics, refining bullet spread behavior, and adding customizable crosshair settings.}
-\resumeItem{Developed spectator system to support casting and live observation of matches.}
-\resumeItem{Built UI components leveraging Unreal's Common UI framework and optimized existing UI widgets.}
-\resumeItem{Implemented localization support to enable multi-language releases.}
-\resumeItemListEnd
-
-\resumeProjectHeading
-{\textbf{Control} $|$ \emph{\href{https://fazeltv.itch.io/control}{\color{blue}itch.io}}}{}
-\resumeItemListStart
-\resumeItem{A sci-fi stealth-action puzzle game where the player plays as a character who needs to escape from an abandoned research facility undetected while discovering the truth behind its existence.}
-\resumeItem{Contributed to the game’s story and dialogue system; developed an in-game system for notes and memory records.}
-\resumeItem{Designed level layouts, including the placement of environmental objects and obstacles.}
-\resumeItem{Built the game’s user interface and introductory tutorial.}
-\resumeItemListEnd
-
-\resumeSubHeadingListEnd
-
-
-
-%----------- RELEVANT COURSEWORK -----------
-
-% \section{Relevant Coursework}
-% \vspace{2pt}
-% \resumeSubHeadingListStart
-% \small{\item{
-% \textbf{Major coursework:}{ Materials Science, Electrical Circuits I-II, Digital System Design, Numerical Methods, Probability Theory, Electronics I-II, Signals and Systems, Electromagnetic Field Theory, Energy Conversion, System Dynamics and Control, Communication Engineering, Pattern Recognition, Introduction to Digital Signal Processing, Introduction to Digital Communications, Introduction to Database Systems, Introduction to Image Processing, Machine Vision} \\ \vspace{3pt}
-
-% \textbf{Minor coursework:}{ Discrete Computational Structures, Introduction to Object-Oriented Programming, Data Structures and Algorithms, Computer Organization, Fundamentals of Software Engineering}
-% }}
-% \resumeSubHeadingListEnd
-
-
-
-%----------- CERTIFICATES -----------
-
-% \section{Certificates}
-% \resumeSubHeadingListStart
-
-% \resumeOrganizationHeading
-% {Procter \& Gamble VIA Certificate Program}{Feb 2022}{Project Management and Personal Productivity}
-
-% \resumeSubHeadingListEnd
-
-
-
-%----------- ORGANIZATIONS -----------
-
-% \section{Organizations}
-% \resumeSubHeadingListStart
-
-% \resumeOrganizationHeading
-% {Institute of Electrical and Electronics Engineers (IEEE)}{Feb 2022 -- Present}{Student Member}
-
-% \resumeSubHeadingListEnd
-
-
-
-%----------- HOBBIES -----------
-
-% \section{Hobbies}
-% \resumeSubHeadingListStart
-% \small{\item{Basketball, Swimming, Fitness, Eight-ball, Horology}}
-% \resumeSubHeadingListEnd
-
-
-
-%----------- REFERENCES -----------
-
-% \section{References}
-% \vspace{2pt}
-% \resumeSubHeadingListStart
-% \item{References available upon request.}
-% \resumeSubHeadingListEnd
-
-
-
-%-------------------------------------------
 \end{document}
